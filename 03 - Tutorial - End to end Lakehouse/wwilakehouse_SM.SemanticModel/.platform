@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "wwilakehouse_SM"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "87ac7283-821a-9115-4d7b-9cb948f78e23"
+  }
+}

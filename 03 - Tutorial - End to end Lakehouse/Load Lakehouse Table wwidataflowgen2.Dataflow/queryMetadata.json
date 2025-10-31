@@ -1,0 +1,32 @@
+{
+  "formatVersion": "202502",
+  "computeEngineSettings": {},
+  "name": "wwilakehouse",
+  "queryGroups": [],
+  "documentLocale": "en-US",
+  "queriesMetadata": {
+    "dimension_customer": {
+      "queryId": "368e32b2-72ff-4dba-bae2-64e339a2003a",
+      "queryName": "dimension_customer",
+      "loadEnabled": false
+    },
+    "DefaultDestination": {
+      "queryId": "f162bc97-ff78-40b1-9e71-694ced8a9853",
+      "queryName": "DefaultDestination",
+      "isHidden": true,
+      "loadEnabled": false
+    }
+  },
+  "connections": [
+    {
+      "path": "Lakehouse",
+      "kind": "Lakehouse",
+      "connectionId": "{\"ClusterId\":\"690dd81c-11ed-4d88-9931-497399d4b570\",\"DatasourceId\":\"eb0c197f-ac68-4519-9dbc-c5ee4af4d06c\"}"
+    },
+    {
+      "path": "https://newaccess-my.sharepoint.com/personal/alessandro_laudoni_newaccess_ch/",
+      "kind": "Web",
+      "connectionId": "{\"ClusterId\":\"690dd81c-11ed-4d88-9931-497399d4b570\",\"DatasourceId\":\"8b884262-cf5e-4744-aa6c-ae0fa5ea7771\"}"
+    }
+  ]
+}
